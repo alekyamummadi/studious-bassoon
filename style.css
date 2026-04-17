@@ -1,0 +1,102 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #ff5733; /* Red background for navbar */
+}
+
+.navbar-brand {
+    color: white !important;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+}
+
+/* Marquee Style */
+.marquee {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+/* Carousel Styles */
+/* Carousel Styles */
+/* Carousel Styles */
+/* Carousel Styles */
+.carousel-item img {
+    width: 100%;
+    height: auto; /* Ensures images scale while maintaining aspect ratio */
+    max-height: 500px; /* Set a max height to prevent overly large images */
+    object-fit: contain; /* Ensures the entire image fits inside the container */
+}
+
+/* Optional: Set a fixed height for the carousel container */
+#foodCarousel {
+    height: 500px; /* Set the height of the carousel */
+    overflow: hidden; /* Ensure any overflow is clipped */
+}
+
+
+
+/* Food Items Section */
+.container.my-5 {
+    margin-top: 20px;
+}
+
+.card-img-top {
+    height: 200px; /* Set image height in food items section */
+    object-fit: cover;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* Offers Section */
+#offers {
+    background-color: #f8f9fa;
+    padding: 50px 0;
+}
+
+#offers .card {
+    margin-bottom: 20px;
+}
+
+#offers .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px; /* Adjust carousel size for smaller screens */
+    }
+
+    #foodCarousel {
+        height: 250px; /* Adjust carousel height for smaller screens */
+    }
+
+    .card-img-top {
+        height: 150px; /* Adjust image height for food items */
+    }
+}

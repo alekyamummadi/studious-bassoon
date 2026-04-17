@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Croissant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Marquee animation */
+        .marquee {
+            white-space: nowrap;
+            overflow: hidden;
+            box-sizing: border-box;
+            animation: scroll-text 10s linear infinite;
+            background-color: #fffae6;
+            padding: 10px 0;
+            color: #333;
+        }
+
+        @keyframes scroll-text {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Navbar styling */
+        .navbar {
+            height: 80px;
+            background-color: #ff6600;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            font-size: 30px;
+            font-weight: bold;
+            color: #fff !important;
+            text-transform: uppercase;
+        }
+
+        .navbar-nav .nav-link {
+            color: #fff !important;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #ffcc00 !important;
+        }
+
+        /* Styling for cards */
+        .card {
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        /* Food section title */
+        h2 {
+            font-family: 'Arial', sans-serif;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Croissant</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#offers">Offers</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Marquee for Offers -->
+    <div class="marquee">
+        <span>🔥 Limited Offer! Get 50% Off on Your First Order! Use Code: FOOD50 🔥</span>
+    </div>
+
+    <!-- Carousel (Sliding Banners) -->
+    <div id="foodCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="b2.jpeg" class="d-block w-100" alt="Pizza">
+            </div>
+            <div class="carousel-item">
+                <img src="b1.jpeg" class="d-block w-100" alt="Burger">
+            </div>
+            <div class="carousel-item">
+                <img src="b3.jpeg" class="d-block w-100" alt="Pasta">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#foodCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#foodCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+    </div>
+
+    <!-- Food Items Section -->
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Our Food Items</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="pizza.jpeg" class="card-img-top" alt="Pizza">
+                    <div class="card-body">
+                        <h5 class="card-title">Pizza - ₹399</h5>
+                        <p class="card-text">Delicious cheesy pizza with fresh toppings.</p>
+                        <a href="pizza-detail.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="pasta.jpeg" class="card-img-top" alt="Pasta">
+                    <div class="card-body">
+                        <h5 class="card-title">Pasta - ₹299</h5>
+                        <p class="card-text">Italian pasta with creamy sauce and vegetables.</p>
+                        <a href="pasta-detail.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="burger.jpeg" class="card-img-top" alt="Burger">
+                    <div class="card-body">
+                        <h5 class="card-title">Burger - ₹199</h5>
+                        <p class="card-text">Juicy burger with crispy fries on the side.</p>
+                        <a href="burger-detail.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Offers Section -->
+    <section id="offers" class="bg-light py-5">
+        <div class="container text-center">
+            <h2>Special Offers</h2>
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="pizza50.jpeg" class="card-img-top" alt="50% Off on Pizza">
+                        <div class="card-body">
+                            <h5 class="card-title">50% Off on Pizza</h5>
+                            <p class="card-text">Get 50% off on all pizza orders this weekend.</p>
+                            <a href="#" class="btn btn-success">Grab Offer</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="burgerb1g1.jpeg" class="card-img-top" alt="Buy 1 Get 1 Free">
+                        <div class="card-body">
+                            <h5 class="card-title">Buy 1 Get 1 Free</h5>
+                            <p class="card-text">Buy 1 burger and get another one for free.</p>
+                            <a href="#" class="btn btn-success">Grab Offer</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="pasgar.jpeg" class="card-img-top" alt="Free Garlic Bread">
+                        <div class="card-body">
+                            <h5 class="card-title">Free Garlic Bread with Pasta</h5>
+                            <p class="card-text">Enjoy a free garlic bread with any pasta order.</p>
+                            <a href="#" class="btn btn-success">Grab Offer</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Croissant. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
